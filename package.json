@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/secfin-ts-cors-credentials-lint",
+  "version": "1.0.0",
+  "description": "Detects insecure wildcard + credentials CORS misconfigurations in HTTP configs.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
